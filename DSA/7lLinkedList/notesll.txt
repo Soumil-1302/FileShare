@@ -1,0 +1,9 @@
+Linked list is basically chains of nodes where each node contains information such as data and a
+pointer to the next node in the chains
+
+Single Linked Lists
+
+Double Linked Lists
+
+
+

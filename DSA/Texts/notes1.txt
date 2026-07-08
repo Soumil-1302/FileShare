@@ -1,0 +1,7 @@
+TRY AGAIN (DO NOT LOOK AT SOLUTIONs)
+LC-54 #Spiral Matrix
+LC-724 #Pivot Index
+
+
+CANT SOLVE 
+LC-435
